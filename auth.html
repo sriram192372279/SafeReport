@@ -152,36 +152,7 @@
     </div>
 
     <script type="module" src="js/auth.js"></script>
-    <script>
-        lucide.createIcons();
-        
-        const toggleAuth = document.getElementById('toggle-auth');
-        const authTitle = document.getElementById('auth-title');
-        const submitBtn = document.getElementById('submit-btn');
-        const regFields = document.getElementById('register-fields');
-        const toggleText = document.getElementById('toggle-text');
-        
-        let isLogin = true;
-
-        toggleAuth.addEventListener('click', () => {
-            isLogin = !isLogin;
-            
-            if (isLogin) {
-                authTitle.innerText = "Citizen Login";
-                submitBtn.innerText = "Sign In to Dashboard";
-                toggleText.innerText = "Don't have an account?";
-                toggleAuth.innerText = "Create Account";
-                regFields.style.display = "none";
-                document.getElementById('forgot-password').style.display = "block";
-            } else {
-                authTitle.innerText = "Create Account";
-                submitBtn.innerText = "Register New Account";
-                toggleText.innerText = "Already have an account?";
-                toggleAuth.innerText = "Sign In";
-                regFields.style.display = "block";
-                document.getElementById('forgot-password').style.display = "none";
-            }
-        });
-    </script>
+</body>
+</html>
 </body>
 </html>
